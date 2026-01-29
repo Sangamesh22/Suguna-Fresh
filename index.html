@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suguna Smart Trace | Farm-to-Fork Transparency Platform</title>
+    <meta name="description"
+        content="Digitally verifiable poultry provenance powered by TransGenie. Trace your Suguna product from farm to fork.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p class="loading-text">Verifying Authenticity</p>
+            <p class="loading-subtext">Connecting to blockchain network</p>
+        </div>
+    </div>
+
+    <main class="container">
+        <!-- Hero Header with Logo -->
+        <header class="header">
+            <!-- Top Bar with Logo -->
+            <div class="header-top">
+                <div class="header-brand">
+                    <img src="suguna-logo.png" alt="Suguna Foods" class="header-logo">
+                </div>
+                <div class="header-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M9 12l2 2 4-4" />
+                        <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
+                    </svg>
+                    <span>Verified</span>
+                </div>
+            </div>
+
+            <!-- Hero Content -->
+            <div class="header-content">
+                <h1 class="brand-title">Smart Trace</h1>
+                <p class="brand-subtitle">Farm-to-Fork Transparency Platform</p>
+                <p class="brand-description">Digitally verifiable poultry provenance powered by TransGenie.</p>
+                <div class="verified-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M9 12l2 2 4-4" />
+                        <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
+                    </svg>
+                    <span>Authenticity Verified</span>
+                </div>
+                <p class="security-note">Blockchain secured · Tamper-proof record</p>
+            </div>
+        </header>
+
+        <!-- Full-width Stats Bar -->
+        <div class="stats-bar">
+            <div class="stats-bar-inner">
+                <div class="stat-item">
+                    <div class="stat-value">847</div>
+                    <div class="stat-label">Verifications</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">99.2</div>
+                    <div class="stat-label">Quality Index</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">48h</div>
+                    <div class="stat-label">Freshness</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Product Section -->
+            <section class="section reveal">
+                <div class="section-header">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path
+                            d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                    </svg>
+                    <h2 class="section-title">Product Identity</h2>
+                </div>
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1587593810167-a84920ea0781?w=400&h=400&fit=crop&q=90"
+                            alt="Fresh Whole Chicken" class="product-image">
+                        <span class="product-grade">Premium Grade</span>
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-name">Fresh Whole Chicken</h3>
+                        <p class="product-quality">Antibiotic-Free · Farm Fresh</p>
+                        <div class="product-meta">
+                            <div class="meta-item">
+                                <div class="meta-label">Batch ID</div>
+                                <div class="meta-value">SF-2026-A1234</div>
+                            </div>
+                            <div class="meta-item">
+                                <div class="meta-label">Processing Plant</div>
+                                <div class="meta-value">Suguna Unit-3, Coimbatore</div>
+                            </div>
+                            <div class="meta-item">
+                                <div class="meta-label">Pack Date</div>
+                                <div class="meta-value">29 Jan 2026, 06:30</div>
+                            </div>
+                            <div class="meta-item">
+                                <div class="meta-label">Best Before</div>
+                                <div class="meta-value highlight">31 Jan 2026</div>
+                            </div>
+                            <div class="meta-item">
+                                <div class="meta-label">Net Weight</div>
+                                <div class="meta-value">1.2 kg</div>
+                            </div>
+                            <div class="meta-item">
+                                <div class="meta-label">Storage Range</div>
+                                <div class="meta-value highlight">0°C to 4°C</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Traceability Timeline -->
+            <section class="section reveal">
+                <div class="section-header">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
+                        <path d="M12 6v6l4 2" />
+                    </svg>
+                    <h2 class="section-title">Traceability Journey</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-step" onclick="toggleMap(this)">
+                        <div class="step-marker">
+                            <span class="step-number">1</span>
+                            <div class="step-line"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-title">Breeding Farm</div>
+                            <div class="step-facility">Suguna Parent Farm, Namakkal</div>
+                            <div class="step-timestamp">22 Jan 2026, 08:00</div>
+                            <div class="step-map">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62614.94!2d78.1674!3d11.2189!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3babce9f0e865f4b%3A0x2c4ef4d2ef3a3fe4!2sNamakkal%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1706519100000!5m2!1sen!2sin"
+                                    allowfullscreen="" loading="lazy"></iframe>
+                                <a href="stage1.html" class="step-details-btn" onclick="event.stopPropagation()">View
+                                    Full Details</a>
+                            </div>
+                        </div>
+                        <div class="step-status">
+                            <svg class="status-check" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                            <span class="status-text">Verified</span>
+                        </div>
+                    </div>
+                    <div class="timeline-step" onclick="toggleMap(this)">
+                        <div class="step-marker">
+                            <span class="step-number">2</span>
+                            <div class="step-line"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-title">Hatchery</div>
+                            <div class="step-facility">Suguna Hatchery, Erode</div>
+                            <div class="step-timestamp">23 Jan 2026, 06:30</div>
+                            <div class="step-map">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125323.4!2d77.7172!3d11.3410!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba96f46762f47ad%3A0xc2600da5c8b52052!2sErode%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1706519100000!5m2!1sen!2sin"
+                                    allowfullscreen="" loading="lazy"></iframe>
+                                <a href="stage2.html" class="step-details-btn" onclick="event.stopPropagation()">View
+                                    Full Details</a>
+                            </div>
+                        </div>
+                        <div class="step-status">
+                            <svg class="status-check" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                            <span class="status-text">Verified</span>
+                        </div>
+                    </div>
+                    <div class="timeline-step" onclick="toggleMap(this)">
+                        <div class="step-marker">
+                            <span class="step-number">3</span>
+                            <div class="step-line"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-title">Feed & Growth</div>
+                            <div class="step-facility">Contract Farm, Salem</div>
+                            <div class="step-timestamp">24–28 Jan 2026</div>
+                            <div class="step-map">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125143.2!2d78.1460!3d11.6643!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3babf1ccbe457b5d%3A0xfaaborb42c8b6c8d!2sSalem%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1706519100000!5m2!1sen!2sin"
+                                    allowfullscreen="" loading="lazy"></iframe>
+                                <a href="stage3.html" class="step-details-btn" onclick="event.stopPropagation()">View
+                                    Full Details</a>
+                            </div>
+                        </div>
+                        <div class="step-status">
+                            <svg class="status-check" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                            <span class="status-text">Verified</span>
+                        </div>
+                    </div>
+                    <div class="timeline-step" onclick="toggleMap(this)">
+                        <div class="step-marker">
+                            <span class="step-number">4</span>
+                            <div class="step-line"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-title">Health Inspection</div>
+                            <div class="step-facility">Veterinary Lab, Coimbatore</div>
+                            <div class="step-timestamp">28 Jan 2026, 14:00</div>
+                            <div class="step-map">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125322.4!2d76.9558!3d11.0168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba859af2f971cb5%3A0x2fc1c81e183ed282!2sCoimbatore%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1706519100000!5m2!1sen!2sin"
+                                    allowfullscreen="" loading="lazy"></iframe>
+                                <a href="stage4.html" class="step-details-btn" onclick="event.stopPropagation()">View
+                                    Full Details</a>
+                            </div>
+                        </div>
+                        <div class="step-status">
+                            <svg class="status-check" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                            <span class="status-text">Verified</span>
+                        </div>
+                    </div>
+                    <div class="timeline-step" onclick="toggleMap(this)">
+                        <div class="step-marker">
+                            <span class="step-number">5</span>
+                            <div class="step-line"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-title">Processing & Packaging</div>
+                            <div class="step-facility">Suguna Unit-3, Coimbatore</div>
+                            <div class="step-timestamp">29 Jan 2026, 06:30</div>
+                            <div class="step-map">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125322.4!2d76.9558!3d11.0168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba859af2f971cb5%3A0x2fc1c81e183ed282!2sCoimbatore%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1706519100000!5m2!1sen!2sin"
+                                    allowfullscreen="" loading="lazy"></iframe>
+                                <a href="stage5.html" class="step-details-btn" onclick="event.stopPropagation()">View
+                                    Full Details</a>
+                            </div>
+                        </div>
+                        <div class="step-status">
+                            <svg class="status-check" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                            <span class="status-text">Verified</span>
+                        </div>
+                    </div>
+                    <div class="timeline-step" onclick="toggleMap(this)">
+                        <div class="step-marker">
+                            <span class="step-number">6</span>
+                            <div class="step-line"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-title">Cold Chain Transport</div>
+                            <div class="step-facility">Coimbatore → Chennai</div>
+                            <div class="step-timestamp">29 Jan 2026, 08:00–10:00</div>
+                            <div class="step-map">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d1000000!2d78.5!3d11.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x3ba859af2f971cb5%3A0x2fc1c81e183ed282!2sCoimbatore!3m2!1d11.0168!2d76.9558!4m5!1s0x3a5265ea4f7d3361%3A0x6e61a70b6863d433!2sChennai!3m2!1d13.0827!2d80.2707!5e0!3m2!1sen!2sin!4v1706519100000!5m2!1sen!2sin"
+                                    allowfullscreen="" loading="lazy"></iframe>
+                                <a href="stage6.html" class="step-details-btn" onclick="event.stopPropagation()">View
+                                    Full Details</a>
+                            </div>
+                        </div>
+                        <div class="step-status">
+                            <svg class="status-check" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                            <span class="status-text">Verified</span>
+                        </div>
+                    </div>
+                    <div class="timeline-step" onclick="toggleMap(this)">
+                        <div class="step-marker">
+                            <span class="step-number">7</span>
+                            <div class="step-line"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-title">Retail Dispatch</div>
+                            <div class="step-facility">Distribution Center, Chennai</div>
+                            <div class="step-timestamp">29 Jan 2026, 10:00</div>
+                            <div class="step-map">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248849.8!2d80.2707!3d13.0827!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265ea4f7d3361%3A0x6e61a70b6863d433!2sChennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1706519100000!5m2!1sen!2sin"
+                                    allowfullscreen="" loading="lazy"></iframe>
+                                <a href="stage7.html" class="step-details-btn" onclick="event.stopPropagation()">View
+                                    Full Details</a>
+                            </div>
+                        </div>
+                        <div class="step-status">
+                            <svg class="status-check" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                            <span class="status-text">Verified</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Compliance Section -->
+            <section class="section reveal">
+                <div class="section-header">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    </svg>
+                    <h2 class="section-title">Quality & Safety</h2>
+                </div>
+                <div class="compliance-grid">
+                    <div class="compliance-item">
+                        <svg class="compliance-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M14 14.76V3.5a2.5 2.5 0 00-5 0v11.26a4.5 4.5 0 105 0z" />
+                        </svg>
+                        <div class="compliance-title">Temperature Compliance</div>
+                        <div class="compliance-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                            Verified
+                        </div>
+                    </div>
+                    <div class="compliance-item">
+                        <svg class="compliance-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z" />
+                        </svg>
+                        <div class="compliance-title">Hygiene Status</div>
+                        <div class="compliance-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                            Verified
+                        </div>
+                    </div>
+                    <div class="compliance-item">
+                        <svg class="compliance-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M1 3h22v18H1zM1 9h22M1 15h22" />
+                        </svg>
+                        <div class="compliance-title">Cold Chain Integrity</div>
+                        <div class="compliance-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                            Verified
+                        </div>
+                    </div>
+                    <div class="compliance-item">
+                        <svg class="compliance-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" />
+                        </svg>
+                        <div class="compliance-title">Quality Validation</div>
+                        <div class="compliance-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                            Verified
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Technology Section -->
+            <section class="section reveal">
+                <div class="section-header">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                    </svg>
+                    <h2 class="section-title">Technology & Trust</h2>
+                </div>
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M5.636 18.364a9 9 0 010-12.728M18.364 5.636a9 9 0 010 12.728M12 12v.01" />
+                            <circle cx="12" cy="12" r="2" />
+                        </svg>
+                        <div class="tech-title">IoT Sensors</div>
+                    </div>
+                    <div class="tech-item">
+                        <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <rect x="2" y="3" width="20" height="14" rx="2" />
+                            <path d="M8 21h8M12 17v4" />
+                        </svg>
+                        <div class="tech-title">AI Monitoring</div>
+                    </div>
+                    <div class="tech-item">
+                        <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71" />
+                            <path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71" />
+                        </svg>
+                        <div class="tech-title">Blockchain Ledger</div>
+                    </div>
+                    <div class="tech-item">
+                        <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                            <path d="M22 4L12 14.01l-3-3" />
+                        </svg>
+                        <div class="tech-title">Quality Assurance</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Certifications Section -->
+            <section class="section reveal">
+                <div class="section-header">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="12" cy="8" r="6" />
+                        <path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12" />
+                    </svg>
+                    <h2 class="section-title">Certifications</h2>
+                </div>
+                <div class="cert-grid">
+                    <div class="cert-item">
+                        <div class="cert-seal">FSSAI</div>
+                        <div class="cert-name">Food Safety</div>
+                        <div class="cert-status">Certified & Audited</div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-seal">HACCP</div>
+                        <div class="cert-name">Hygiene Control</div>
+                        <div class="cert-status">Certified & Audited</div>
+                    </div>
+                    <div class="cert-item cert-clickable" onclick="openCertModal('iso')">
+                        <div class="cert-seal">ISO</div>
+                        <div class="cert-name">ISO 22000</div>
+                        <div class="cert-status">Click to View Certificate</div>
+                    </div>
+                    <div class="cert-item cert-clickable" onclick="openCertModal('halal')">
+                        <div class="cert-seal">HALAL</div>
+                        <div class="cert-name">Halal Certified</div>
+                        <div class="cert-status">Click to View Certificate</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Actions Section -->
+            <section class="section reveal">
+                <div class="section-header">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" />
+                    </svg>
+                    <h2 class="section-title">Feedback</h2>
+                </div>
+                <div class="action-grid">
+                    <button class="btn btn-primary" onclick="rateProduct()">Rate Product</button>
+                    <button class="btn btn-secondary" onclick="reportIssue()">Report Issue</button>
+                    <button class="btn btn-outline" onclick="contactSupport()">Contact Support</button>
+                </div>
+            </section>
+        </div>
+
+        <!-- Verification Bar -->
+        <div class="verification-bar">
+            <p class="verification-text">This product has been verified <strong>847</strong> times</p>
+            <p class="verification-meta">Last verification: 5 minutes ago from Chennai</p>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p class="footer-brand">Suguna Foods</p>
+            <div class="footer-powered">
+                <p class="footer-powered-label">Secured by</p>
+                <p class="footer-powered-value">TransGenie · Hyperledger Fabric</p>
+                <p class="footer-record">0x8f5e...9b3d</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Terms</a>
+                <span>|</span>
+                <a href="#">Privacy</a>
+                <span>|</span>
+                <a href="#">Food Safety Compliance</a>
+            </div>
+            <p class="footer-copyright">© 2026 Suguna Foods. All rights reserved.</p>
+        </footer>
+    </main>
+
+    <!-- Certificate Modal -->
+    <div class="cert-modal" id="certModal">
+        <div class="cert-modal-backdrop" onclick="closeCertModal()"></div>
+        <div class="cert-modal-content">
+            <button class="cert-modal-close" onclick="closeCertModal()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path d="M18 6L6 18M6 6l12 12" />
+                </svg>
+            </button>
+            <div class="cert-modal-body">
+                <div class="cert-image-wrapper">
+                    <img id="certImage" src="halal-certificate.jpg" alt="Certificate" class="cert-image">
+                    <img src="suguna-logo.png" alt="Suguna Foods" class="cert-logo-overlay">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Scroll Reveal Animation
+        document.addEventListener('DOMContentLoaded', function () {
+            const reveals = document.querySelectorAll('.reveal');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+            reveals.forEach(el => observer.observe(el));
+        });
+
+        // Certificate Modal Functions
+        function openCertModal(certType) {
+            const certImage = document.getElementById('certImage');
+            if (certType === 'iso') {
+                certImage.src = 'iso-certificate.jpg';
+                certImage.alt = 'ISO 22000 Certificate';
+            } else if (certType === 'halal') {
+                certImage.src = 'halal-certificate.jpg';
+                certImage.alt = 'Halal Certificate';
+            }
+            document.getElementById('certModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCertModal() {
+            document.getElementById('certModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+                closeCertModal();
+            }
+        });
+
+        // Toggle Map visibility on timeline steps
+        function toggleMap(element) {
+            // Close other open maps
+            document.querySelectorAll('.timeline-step.map-open').forEach(step => {
+                if (step !== element) {
+                    step.classList.remove('map-open');
+                }
+            });
+            // Toggle current map
+            element.classList.toggle('map-open');
+        }
+    </script>
+</body>
+
+</html>
